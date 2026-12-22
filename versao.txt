@@ -1,0 +1,5 @@
+1.3
+16AB2188B04AE6B2D5630F8F9E59D820409E78981C7C73AAD76E9E68B38834CF
+Atualização automática: o programa avisa quando houver versão nova
+Mix do YouTube: baixa só os 25 vídeos do mix
+Oferece instalar o ffmpeg ao baixar sem ele
