@@ -57,7 +57,7 @@ $UrlYtDlp  = 'https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.e
 $UrlFFmpeg = 'https://github.com/yt-dlp/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip'
 
 # Versão deste programa. Ao publicar uma atualização, aumente este número.
-$Versao     = '1.3'
+$Versao     = '1.4'
 $ArquivoApp = Join-Path $AppDir 'DownloaderDeVideos.ps1'
 # Onde ficam as atualizações (repositório público no GitHub).
 $UrlAtualizacao = 'https://raw.githubusercontent.com/poxacaiq/downloader-de-videos/main'
@@ -1431,7 +1431,7 @@ function Start-DownloadUrls([string[]]$urls) {
     $a = @(
         '--newline', '--no-mtime', '--windows-filenames',
         '-P', ('"{0}"' -f $pastaArg),
-        '-o', '"%(title).80B [%(id)s].%(ext)s"',
+        '-o', '"%(title).120B.%(ext)s"',
         (Get-ArgsFormato (Get-IndiceMarcado $radios) $temFF),
         $(if ($ui.ChkPlaylist.IsChecked) { '--yes-playlist' } else { '--no-playlist' }),
         '--print-to-file', 'after_move:filepath', ('"{0}"' -f $feitos),
